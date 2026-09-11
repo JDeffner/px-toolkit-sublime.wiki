@@ -1,0 +1,31 @@
+# Troubleshooting
+
+## No server features
+
+Check that LSP 2.13 or newer is installed and restart Sublime if you installed it after LSP-px. Open a saved script inside an editable mod, then run **Paradox: Index Health**, **LSP: Troubleshoot Server**, or **LSP: Toggle Log Panel**.
+
+Check that `gamePath` points to CK3's `game` folder. If syntax was not assigned, verify the mod root and use the Paradox syntax command when appropriate. Unrelated text and YAML files are not automatically treated as mod files.
+
+## Download or runtime failure
+
+Check network access for first installation. Set `px.node_path` if Node cannot be found, or use `px.server_command` for an existing offline server. Linux and macOS need an installed Node runtime.
+
+Do not bypass a checksum failure. For a damaged managed installation, close Sublime, move the specific version directory under `Package Storage/LSP-px` aside, and restart. Keep unrelated package storage intact.
+
+## Missing parent data or invalid playset
+
+Use a JSON object with an array, for example `{"parents":["../base_mod"]}`. Do not use a single string or null. Playset paths are relative to the mod; relative server settings use the first project folder.
+
+Fix and save the playset. If necessary, run **Paradox: Restart Server / Rebuild Index**. This works with an HTML report focused. Reload must finish before new parent definitions become available.
+
+## Refused edit
+
+Package writers protect dependency and vanilla files. Write an override in the editable mod instead. For localization, check the selected language, filename, header, and duplicate entries. For a stale source message, reopen the command against the current buffer.
+
+## Tiger does not start or results look old
+
+Save every dirty buffer in the target mod. Check `px.tiger_path` and the output panel. A rejected rerun leaves the current validator running; use the cancel command to stop it. Results are published only when the checked source still matches. Save and rerun after edits.
+
+## Reporting an issue
+
+Include the package revision, Sublime build, LSP version, operating system, relevant settings, and the smallest example that reproduces the issue. State whether the problem comes from LSP diagnostics, Tiger, or a package command. Remove private paths and mod content you do not want to share.
