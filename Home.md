@@ -19,3 +19,13 @@ I don't use Sublime Text regularly, so anyone interested is welcome to take over
 - [Development and testing](Development-and-testing): builds, tests, and release checks.
 
 The package is not affiliated with Paradox Interactive. It reads game data from your installation and does not distribute game files.
+
+## License and project policies
+
+This package uses **GPL-3.0-or-later**, matching the main toolkit. See the [license grant](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/COPYRIGHT) and [full license](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/LICENSE).
+
+Read the [contribution guide](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/CONTRIBUTING.md), [support policy](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/SUPPORT.md), and [Code of Conduct](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/CODE_OF_CONDUCT.md) before participating. They describe the volunteer maintenance schedule and how to propose a handover.
+
+Report vulnerabilities through [GitHub private reporting](https://github.com/JDeffner/px-toolkit-sublime/security/advisories/new), following the [security policy](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/SECURITY.md). Do not put exploit details in public issues.
+
+These policy links identify the revision introduced in [PR #1](https://github.com/JDeffner/px-toolkit-sublime/pull/1). Repository templates and policies become the default after that PR is merged.

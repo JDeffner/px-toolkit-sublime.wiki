@@ -28,3 +28,7 @@ Use the isolated portable profile created by `scripts/setup_sublime_test.py`. Fo
 Use the checked-out revision's validation record and CI results. Existing successful CI runs do not validate later uncommitted changes. Broad CK3/Tiger workflows were exercised locally on Windows; the CI editor suite covers a smaller set of behaviors.
 
 Before a stable public release, complete visual checks of completion, hover, hints, colors, and DDS hovers. In-game correctness, very large total-conversion performance, and Package Control acceptance are separate checks.
+
+## Contributing
+
+The [contribution guide](https://github.com/JDeffner/px-toolkit-sublime/blob/e2e9a03e850cdad5f23d945ad6ca5e78593b3ef1/CONTRIBUTING.md) covers development setup, the code map, source-write safeguards, verification, and pull requests. Contributions use GPL-3.0-or-later. No response or release deadline is guaranteed; maintainer handover proposals are welcome.
