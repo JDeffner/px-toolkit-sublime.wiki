@@ -4,6 +4,12 @@ LSP-px connects Sublime Text 4 to the Paradox Language Server. It provides navig
 
 This wiki describes the development version. The managed server is px-lsp 0.3.4. Existing release candidates may not contain the latest adapter fixes. Check the package revision before relying on new behavior.
 
+## Maintenance and project takeover
+
+I don't use Sublime Text regularly, so anyone interested is welcome to take over this project's maintenance. I'll still try to fix issues when I have time, but the [main Paradox Modding Toolkit](https://github.com/JDeffner/paradox-modding-toolkit) will always be my priority. If you'd like to take over, please [open an issue](https://github.com/JDeffner/px-toolkit-sublime/issues) so we can arrange the handover.
+
+## Documentation
+
 - [Installation](Installation): requirements, first setup, and offline use.
 - [Projects and dependencies](Projects-and-dependencies): editable mods, game files, and parent mods.
 - [Settings](Settings): all server and adapter options.
