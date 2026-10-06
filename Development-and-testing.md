@@ -36,7 +36,7 @@ The [contribution guide](https://github.com/JDeffner/px-toolkit-sublime/blob/mai
 
 ## Release review, 6 October 2026
 
-Release 0.1.0-rc.3 uses px-lsp 0.3.8 from toolkit v0.5.5 (prerelease). Standalone Python passed 61 tests and skipped 23 native tests. All 84 tests passed inside Sublime 4200. The live editor passed all 26 CK3/Tiger workflows with the bundled Node 24.18.1 runtime. A clean managed install selected 0.3.8, and an offline restart retained it.
+Release 0.1.0 uses px-lsp 0.3.8 from toolkit v0.5.5 (prerelease). The unchanged implementation was checked on 0.1.0-rc.3. Standalone Python passed 61 tests and skipped 23 native tests. All 84 tests passed inside Sublime 4200. The live editor passed all 26 CK3/Tiger workflows with the bundled Node 24.18.1 runtime. A clean managed install selected 0.3.8, and an offline restart retained it.
 
 The baseline and managed protocol checks passed on 0.3.8. The minimum supported 0.3.4 also passed. The smoke client now declares versioned workspace edits and checks actual rename ranges, text, document versions, and symbol kinds, including unsaved buffers. This resolves the earlier 0.3.6 smoke-test failure.
 
@@ -44,10 +44,10 @@ The corrected Paradox scheme and adjacent-pane source opening passed native regr
 
 DDS hovers displayed the expected texture and checkerboard transparency. RGB, HSV, and hex swatches rendered correctly. Clicking a swatch opened the native format picker; RGB-to-HSV conversion and Undo changed and restored the expected source. Localization, constant, and scope hints were readable without overlapping source text.
 
-All six [platform jobs](https://github.com/JDeffner/px-toolkit-sublime/actions/runs/37403635429) passed on release revision `7885810bdecbca5ad410697aa3028fc336596ca0`: core/protocol and native Sublime tests on Windows, Linux, and macOS. The CI-built Linux package has the same SHA-256 as the local release package. CI uses the job token for GitHub API metadata requests to avoid shared anonymous rate limits. The release remains a prerelease while its upstream baseline is a prerelease. See the [release procedure](https://github.com/JDeffner/px-toolkit-sublime/blob/main/docs/RELEASING.md) and [validation record](https://github.com/JDeffner/px-toolkit-sublime/blob/main/docs/VALIDATION.md).
+All six [platform jobs](https://github.com/JDeffner/px-toolkit-sublime/actions/runs/37404272645) passed on the final 0.1.0 revision `ef129bb822f8f5fe8b5e33f3590063e76bad4176`: core/protocol and native Sublime tests on Windows, Linux, and macOS. The CI-built Linux package has the same SHA-256 as the local release package. CI uses the job token for GitHub API metadata requests to avoid shared anonymous rate limits. The package is now a normal release; the toolkit dependency retains its separate prerelease status. See the [release procedure](https://github.com/JDeffner/px-toolkit-sublime/blob/main/docs/RELEASING.md) and [validation record](https://github.com/JDeffner/px-toolkit-sublime/blob/main/docs/VALIDATION.md).
 
 ## Maintaining screenshots
 
-The wiki keeps its images under `images/`. The captures use a synthetic mod, hide mouse pointers and text carets, and crop the title and status bars. The current screenshot set was captured on px-lsp 0.3.5 with Mariana and the package's semantic rules; localization panes were arranged manually. The current candidate's corrected scheme and pane placement have since passed native tests. The captures show feature output, not in-game acceptance.
+The wiki keeps its images under `images/`. The captures use a synthetic mod, hide mouse pointers and text carets, and crop the title and status bars. The current screenshot set was captured on px-lsp 0.3.5 with Mariana and the package's semantic rules; localization panes were arranged manually. The corrected scheme and pane placement have since passed native tests. The captures show feature output, not in-game acceptance.
 
 When a command or supported version changes, check its page, screenshot caption, settings reference, and troubleshooting entry together. Verify every image and internal link in a rendered preview before updating the public wiki.

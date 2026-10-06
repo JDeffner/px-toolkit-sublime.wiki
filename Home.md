@@ -2,7 +2,7 @@
 
 LSP-px connects Sublime Text 4 to the Paradox Language Server. Use it to write CK3 scripts, follow definitions, edit localization, inspect GUI source, and run validation.
 
-This wiki describes [LSP-px 0.1.0-rc.3](https://github.com/JDeffner/px-toolkit-sublime/releases/tag/v0.1.0-rc.3). The package and server have separate versions. This release uses px-lsp 0.3.8 from the toolkit v0.5.5 prerelease. Managed servers use that tested baseline or a newer stable release unless you pin another supported version. See [Installation](Installation) for the update and rollback controls.
+This wiki describes [LSP-px 0.1.0](https://github.com/JDeffner/px-toolkit-sublime/releases/tag/v0.1.0). The package and server have separate versions. This release uses px-lsp 0.3.8 from the toolkit v0.5.5 prerelease. Managed servers use that tested baseline or a newer stable release unless you pin another supported version. See [Installation](Installation) for the update and rollback controls.
 
 ![CK3 event source with syntax colors and localization hints in Sublime Text](https://raw.githubusercontent.com/wiki/JDeffner/px-toolkit-sublime/images/editing-overview.png)
 
@@ -19,7 +19,7 @@ Use [Settings](Settings) for configuration and [Troubleshooting](Troubleshooting
 
 This adapter supports CK3. Event relationships, dynasty data, and GUI layouts use native lists and reports. It does not render a live game interface or provide a graphical designer.
 
-The 0.1.0-rc.3 release review includes native tests, live CK3/Tiger workflows, protocol checks, and visual checks of DDS previews, color conversion, and hints. The screenshots show Sublime 4200 with px-lsp 0.3.5, not a certification of every supported version or platform. See the dated [release review](Development-and-testing#release-review-6-october-2026).
+The 0.1.0 release review includes native tests, live CK3/Tiger workflows, protocol checks, and visual checks of DDS previews, color conversion, and hints. The screenshots show Sublime 4200 with px-lsp 0.3.5, not a certification of every supported version or platform. See the dated [release review](Development-and-testing#release-review-6-october-2026).
 
 Screenshots use a synthetic example mod and Mariana with the package's semantic color rules. Mouse pointers and text carets are hidden. The title and status bars are cropped. The localization example uses manually arranged panes. These presentation choices do not change the feature output.
 

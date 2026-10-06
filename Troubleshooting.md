@@ -30,7 +30,7 @@ Older candidates had an incomplete Paradox color scheme. Update the package for 
 
 ## Localization opens in the wrong pane
 
-The current candidate opens an already-open localization file in the other group. On older candidates, drag the localization tab into the other group. Pane changes do not save buffer edits. The earlier screenshot in [Authoring and validation](Authoring-and-validation) uses a manual arrangement.
+Release 0.1.0 opens an already-open localization file in the other group. On older candidates, drag the localization tab into the other group. Pane changes do not save buffer edits. The earlier screenshot in [Authoring and validation](Authoring-and-validation) uses a manual arrangement.
 
 ## Missing parent data or invalid playset
 

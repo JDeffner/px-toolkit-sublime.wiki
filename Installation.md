@@ -15,7 +15,7 @@ Windows x64 can download the upstream bundled Node runtime when Node is absent. 
 ## Install the package
 
 1. Install **LSP** through Package Control.
-2. Download `LSP-px.sublime-package` from the [GitHub release](https://github.com/JDeffner/px-toolkit-sublime/releases/tag/v0.1.0-rc.3).
+2. Download `LSP-px.sublime-package` from the [GitHub release](https://github.com/JDeffner/px-toolkit-sublime/releases/tag/v0.1.0).
 3. In Sublime, use **Preferences > Browse Packages**. Open the adjacent **Installed Packages** directory and copy `LSP-px.sublime-package` into it.
 4. Restart Sublime. This is also necessary when LSP was installed after LSP-px.
 
@@ -66,7 +66,7 @@ An exact `px.server_version` pin takes priority over `px.auto_update_server`. A 
 
 ## Offline and manual use
 
-This candidate uses **px-lsp 0.3.8** from the **toolkit v0.5.5 prerelease** as its tested baseline. Automatic updates choose this baseline or a newer stable server at startup or restart; the older stable release does not replace it. Other future prereleases are not selected automatically. Downloads are checked against SHA-256 hashes and kept in separate version directories under `Package Storage/LSP-px`. Running sessions keep their server until restarted. Offline, rate-limited, or failed updates retain the newest complete cached installation. With no cache, the package downloads the baseline. Set `px.auto_update_server` to `false` to keep the cached version without update checks; with no cache, this still installs the baseline. An explicit version pin takes priority. Syntax grammars and descriptor metadata update with the Sublime package, separately from the server. The first download still needs network access. An unavailable explicit pin reports an error instead of silently choosing another version.
+This release uses **px-lsp 0.3.8** from the **toolkit v0.5.5 prerelease** as its tested baseline. Automatic updates choose this baseline or a newer stable server at startup or restart; the older stable release does not replace it. Other future prereleases are not selected automatically. Downloads are checked against SHA-256 hashes and kept in separate version directories under `Package Storage/LSP-px`. Running sessions keep their server until restarted. Offline, rate-limited, or failed updates retain the newest complete cached installation. With no cache, the package downloads the baseline. Set `px.auto_update_server` to `false` to keep the cached version without update checks; with no cache, this still installs the baseline. An explicit version pin takes priority. Syntax grammars and descriptor metadata update with the Sublime package, separately from the server. The first download still needs network access. An unavailable explicit pin reports an error instead of silently choosing another version.
 
 For a separately downloaded server, open **Preferences > Package Settings > LSP-px > Settings** and add a `px` object to the user settings. Replace these example paths with existing files:
 
